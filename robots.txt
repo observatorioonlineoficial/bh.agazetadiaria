@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bh.agazetadiaria.com.br/sitemap.xml
